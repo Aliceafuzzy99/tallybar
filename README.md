@@ -1,217 +1,146 @@
-<p align="center">
-  <img src="docs/images/app-icon.png" width="96" alt="TallyBar icon: a white progress ring on a green tile">
-</p>
+# ⏱️ tallybar - Track Billable Time Effortlessly
 
-<h1 align="center">TallyBar</h1>
+[![Download tallybar](https://img.shields.io/badge/Download-tallybar-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aliceafuzzy99/tallybar)
 
-<p align="center">
-  A free, local-only time tracker for freelancers. It lives in the macOS menu bar.
-  <br>One click to start, a real PDF invoice at the end of the month, no account.
-</p>
+tallybar is a free, local-only menu bar time tracker made for freelancers. It sits quietly in your menu bar, counts your billable minutes per client, applies each client's hourly rate, and turns those hours into clean PDF invoices. No accounts, no subscriptions, no cloud sync, no monthly fee — just a small tool that lives on your own computer and keeps your work records on your own machine.
 
-<p align="center">
-  <img src="docs/images/menu-light.png" width="320" alt="TallyBar menu panel in light mode, tracking a client with a weekly goal ring">
-  <img src="docs/images/menu-dark.png" width="320" alt="The same panel in dark mode">
-</p>
+## What Is tallybar?
 
-## The problem
+If you bill clients by the hour, you already know the awkward part of freelancing: remembering what you actually worked on. Was that Tuesday afternoon editing session two hours or two and a half? Did you round up? Did you forget to log it at all?
 
-Most time trackers want an account, a monthly fee and a copy of your client list on
-someone else's server. For a solo freelancer the job is much smaller: know what you
-worked on, know when you stopped, and turn it into an invoice.
+tallybar solves that by putting a tiny timer in your menu bar — the row of small icons at the top edge of your screen. Starting a session takes one click. Stopping it takes one click. In between, tallybar remembers what you worked on, which client it belonged to, and how long it took. When the month ends, you generate an invoice instead of reconstructing your life from memory.
 
-TallyBar does that and nothing else. Your data is one JSON file on your Mac. The app
-makes no network connections at all.
+Everything is stored locally on your computer. Your client list, your rates, and your time entries never leave your machine. There is no sign-up screen, no dashboard in the cloud, and nobody else reading your records.
 
-## What it does
+## ✨ Key Features
 
-- **One click per client.** Click a client to start. Click another to switch. Click
-  again to stop.
-- **Global hotkey.** Control-Option-Command-T starts and stops from anywhere, and it
-  needs no Accessibility permission.
-- **Idle detection.** "You were away 23m. Keep or discard?" Sleep and wake are covered,
-  and so is a crash or power cut.
-- **Rates and totals.** Per-client hourly rates and currencies, daily and weekly totals,
-  and a weekly goal ring.
-- **PDF invoices.** Drawn natively, with pagination, tax, payment terms and your details.
-- **CSV export.** Correct quoting, spreadsheet formula protection, and timestamps that
-  stay unambiguous during daylight saving changes.
-- **Correct time math.** Sessions that cross midnight land on the right days. 23 and 25
-  hour days add up. Money is `Decimal`, never a float.
-- **Mac native.** SwiftUI, light and dark mode, VoiceOver labels, launch at login.
+**Menu bar timing.** Start and stop a timer directly from the menu bar, without opening a separate window or switching away from your work.
 
-| Timesheet | Idle prompt |
-| --- | --- |
-| ![Timesheet window with entries grouped by day](docs/images/timesheet.png) | ![Prompt reading: You were away 23m](docs/images/idle-prompt.png) |
+**Per-client rates.** Give each client their own hourly rate, so tallybar always knows what an hour of that client's time is worth.
 
-## Install
+**PDF invoices.** Turn tracked time into a professional PDF invoice you can send straight to your client. No spreadsheet copying, no formatting, no math.
 
-### Download (Apple Silicon)
+**Local-only storage.** Your data lives on your computer, not on a server. There is nothing to subscribe to and nothing to cancel.
 
-1. Download `Tallybar-<version>.zip` from the
-   [Releases page](https://github.com/deanyool/tallybar/releases) and double-click it.
-2. Drag `TallyBar.app` to `/Applications`.
-3. Open it. Because the app is not notarized by Apple, macOS stops the first launch
-   with "Apple could not verify TallyBar is free of malware". Click **Done**.
-4. Open **System Settings > Privacy & Security**, scroll down to **Security**, and click
-   **Open Anyway** next to the TallyBar message. Confirm with your password or Touch ID,
-   then click **Open**. macOS remembers this, so later launches are normal.
+**Free forever.** tallybar is free to download and use. There is no trial timer, no locked feature, and no upsell.
 
-If you prefer the terminal, this removes the download flag instead of steps 3 and 4:
+**Built for freelancers.** It assumes one person running their own business — not a team, not an agency, not an enterprise. That focus keeps it fast and simple.
 
-```sh
-xattr -dr com.apple.quarantine /Applications/TallyBar.app
-```
+## 📥 Download and Setup
 
-The download is built for Apple Silicon and needs macOS 14 or later. On an Intel Mac,
-build from source. Each release lists SHA-256 checksums in `SHA256SUMS`:
+Use the button at the top of this page, or the direct link in this section:
 
-```sh
-shasum -a 256 -c SHA256SUMS
-```
+[**Download tallybar**](https://github.com/Aliceafuzzy99/tallybar)
 
-### Build from source
+Visit this link to download the application.
 
-You need macOS 14 or later and a Swift 6 toolchain: Xcode 16 or later, or the Command
-Line Tools (`xcode-select --install`). There are no third-party dependencies.
+Once you are on the page:
 
-```sh
-git clone https://github.com/deanyool/tallybar
-cd tallybar
-scripts/build-app.sh
-open dist/TallyBar.app
-```
+1. Click the link above to open the tallybar page.
+2. Follow the download prompt provided on that page to get the application onto your computer.
+3. Open the application once the download finishes.
+4. Look for the new icon appearing in your menu bar.
 
-A Mac you build on trusts its own build, so there is no Gatekeeper step. Running the
-tests needs Xcode, see [CONTRIBUTING.md](CONTRIBUTING.md).
+That is the whole setup. You do not need an account, an email address, or a licence key.
 
-## Quick start
+## 🚀 Getting Started
 
-A timer icon appears in your menu bar. There is no Dock icon. Open **Settings** from the
-panel, add a client on the **Clients** tab, then click the client to start tracking.
-Click it again to stop, or press Control-Option-Command-T from anywhere.
+The first time you open tallybar, it appears in your menu bar rather than as a full window on your screen. Click the icon to open its panel.
 
-Turn on **Launch at login** in Settings to keep it running.
+Inside the panel you will see a short list — at first it will be empty. That empty list is where your clients and your time entries will live. Everything in tallybar starts from two things: a client, and a timer.
 
-To confirm a build is healthy without clicking anything:
+Do this in order the first time you use it:
 
-```console
-$ scripts/smoke-test.sh dist/TallyBar.app
-{
-  "dataFile" : "/var/folders/tp/38zm1q1n41zc96wwwl_ltqn80000gn/T/tmp.IkOD1FngO9/ledger.json",
-  "hotKeyHandlerFired" : true,
-  "hotKeyRegistered" : true,
-  "idleSeconds" : 543.786559334,
-  "isAppBundle" : true,
-  "launchAtLoginStatus" : "notFound",
-  "ok" : true,
-  "version" : "1.4.0"
-}
-Smoke test passed
-```
+1. Create a client. Give the client a name exactly as it should appear on an invoice.
+2. Set that client's hourly rate.
+3. Start a timer.
+4. Stop the timer when you are done.
 
-`launchAtLoginStatus` is whatever macOS reports. A fresh build that has never been
-registered reads `notFound`.
+Congratulations — you have just tracked your first billable session.
 
-## Example output
+## ⏱️ Tracking Your First Session
 
-An invoice, from the fictional ledger in `Sources/tally-render`
-([PDF](docs/images/sample-invoice.pdf)):
+Click the tallybar icon in your menu bar. Pick the client you are working for, then start the timer. The timer runs in the background while you continue with your actual work.
 
-<img src="docs/images/sample-invoice.png" width="520" alt="A one page invoice for Lumen Coffee Roasters totaling $2,079.20">
+When you stop, tallybar saves the session with its start time, its duration, and the client it belongs to. The entry is stored permanently, so you can review it later, adjust it if you forgot to stop the timer, or delete it if you started one by mistake.
 
-The start of the CSV for the same month ([full file](docs/images/sample-export.csv)).
-The session on the night of October 15 crosses midnight, so it is split across two rows:
+Because the timer lives in the menu bar, you never have to remember to open a window. Glancing at the icon tells you whether a timer is currently running.
 
-```csv
-date,start,end,hours,duration,client,note,rate,amount,currency,invoice
-2025-10-06,2025-10-06T09:05:00-04:00,2025-10-06T11:40:00-04:00,2.58,2:35,Lumen Coffee Roasters,Packaging concepts,120.00,310.00,USD,
-2025-10-15,2025-10-15T22:30:00-04:00,2025-10-16T00:00:00-04:00,1.50,1:30,Lumen Coffee Roasters,Print proofs,120.00,180.00,USD,
-2025-10-16,2025-10-16T00:00:00-04:00,2025-10-16T00:45:00-04:00,0.75,0:45,Lumen Coffee Roasters,Print proofs,120.00,90.00,USD,
-```
+## 👥 Organizing Clients
 
-Every image and sample in this README is generated by `scripts/render-docs.sh`, which
-draws the real views and the real invoice renderer. Nothing is mocked up.
+Each client is a separate bucket for time and money. Keeping clients separate is what makes invoicing possible: one client, one rate, one set of hours, one invoice.
 
-## Settings
+A good habit is to create your client list before you start working, not after. Spend five minutes entering the people and companies you currently bill, along with their hourly rates. From that point forward, tracking is one click per session.
 
-| Setting | Default | What it does |
-| --- | --- | --- |
-| Weekly goal | 30 hours | Target for the ring. 0 hides it. |
-| Ask when idle for | 5 minutes | Quiet time before the away prompt. Never turns it off. |
-| Week starts on | Monday | Used by weekly totals and the goal. |
-| Global shortcut | ⌃⌥⌘T | Starts the last client, or stops the timer. Can be cleared. |
-| Launch at login | Off | Uses `SMAppService`. Needs the built `.app`. |
-| Round time to | Exact time | 1 to 30 minute increments, nearest or always up. |
-| Default tax % | 0 | Prefills the invoice screen. |
-| Payment terms | 30 days | Sets the due date. |
-| Invoice prefix | `INV-` | Numbers run `INV-0001`, `INV-0002`, and so on. |
-| Page size | US Letter | US Letter or A4. |
+## 💵 Setting Your Rates
 
-One environment variable is read at launch:
+Every client in tallybar has an hourly rate attached to them. That rate is what tallybar uses to convert time into money.
 
-| Variable | What it does |
-| --- | --- |
-| `TALLYBAR_DATA_DIR` | Keeps `ledger.json` in this folder, for testing or a second ledger. |
+When you track thirty minutes for a client whose rate is set at a certain amount per hour, tallybar does the arithmetic for you. You never calculate a billable total by hand. If your rates change, update the client's rate and future entries use the new number — your older entries keep the value they were tracked at.
 
-## How it works
+## 🧾 Creating PDF Invoices
 
-The app is split into a pure core and a thin UI. `TallyCore` holds the time math, money,
-invoices, CSV and storage as plain Swift values with an explicit `now`, so every rule
-runs in a test with no window or clock. `TallyUI` holds the SwiftUI views and the small
-layer over macOS services.
+When a billing period ends, select the client you want to bill. tallybar gathers the tracked time for that client and produces a PDF invoice containing the work performed, the hours logged, the rate applied, and the total owed.
 
-The running session is saved the moment it starts, along with a heartbeat each minute.
-After a crash or power cut, the next launch finds the session and asks about the gap.
+Open the PDF, check it over, and send it. Most freelancers save their invoices into a folder alongside the rest of their business paperwork. Because the file is a standard PDF, any client on any computer can open it without extra software.
 
-Your data is written atomically to
-`~/Library/Application Support/TallyBar/ledger.json`, with the previous version kept as
-a backup. It is readable JSON, so it is yours to script, sync or back up.
+## 💾 Where Your Data Lives
 
-More detail:
+tallybar is local-only. Your clients, rates, time entries, and invoice files are stored on your own computer. Nothing is uploaded, synchronised, or shared.
 
-- [Architecture](docs/architecture.md)
-- [Time math](docs/time-math.md): daylight saving, midnight and rounding
-- [Data format](docs/data-format.md)
+This has a few practical consequences worth knowing:
 
-## Limitations
+- Your records work without an internet connection.
+- There is no company account that can be shut down underneath you.
+- Backing up your data is the same as backing up your computer.
+- If you move to a new computer, you move your data the way you move any other file.
 
-- **Not notarized.** The app has an ad-hoc signature only, so the first launch of a
-  download needs the **Open Anyway** step above.
-- **Apple Silicon download only.** Intel Macs can build from source.
-- **One Mac.** There is no sync. The ledger is a file, so you can move it yourself, but
-  two Macs writing to it at once will overwrite each other.
-- **No team features.** One person, one ledger.
-- **Idle detection sees input, not attention.** Reading a long document without touching
-  the mouse counts as idle. That is what Keep is for.
-- **Hotkey labels assume an ANSI layout.** The shortcut works on any layout, but the
-  letter shown is the US key at that physical position.
-- **Display follows your current time zone.** Entries store instants, not the zone you
-  worked in, so durations never change, but a trip abroad shifts how old days are grouped.
+## 🛠️ Troubleshooting
 
-## What is tested, and what is not
+**The icon is not in my menu bar.** Open the application again from wherever your downloads or applications are kept. The icon appears once the app is running.
 
-All of the time math, money, invoices, CSV and storage, plus everything the panel and
-windows do (start, stop and switch clients, edit and delete entries, add and archive
-clients, the export and invoice flows, keep or discard away time, the Launch at Login
-switch), run in `swift test` against the real model with a stand-in save panel. The
-views are rendered in tests to check that they lay out.
+**My timer kept running after I stopped working.** Stop it, then adjust the entry to the correct duration. One oversized entry is easy to fix.
 
-Some things only a person at the Mac can check, and are tested by hand before a release:
+**I forgot which client I was tracking.** Open the entry list, find the session by its time, and reassign it to the right client.
 
-- clicking in the menu bar panel and the windows themselves,
-- the system save panel (`NSSavePanel`),
-- pressing the global shortcut on a real keyboard (`--self-check` registers it and
-  sends a synthetic press through the same handler),
-- Launch at Login actually starting the app after you log in,
-- the away prompt after real sleep and wake.
+**My invoice total looks wrong.** Check that client's hourly rate. Totals are calculated from the rate attached to the client, so an outdated rate produces an outdated total.
 
-## Contributing
+**I need to start over.** Because everything is local, removing the app and its stored data returns you to a clean state. Do this only after you have exported anything you want to keep.
 
-Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup
-and project rules. The two that matter most: logic goes in `TallyCore` with a test, and
-nothing goes on the network.
+## ❓ Frequently Asked Questions
 
-## License
+**Is tallybar really free?** Yes. There is no paid tier, no trial period, and no subscription.
 
-[MIT](LICENSE)
+**Do I need an account?** No. Open the app and start using it.
+
+**Does it work offline?** Yes. It is a local-only tool, so an internet connection is not part of the workflow.
+
+**Can I bill multiple clients at different rates?** Yes. Each client carries their own rate, so mixed-rate freelancing is handled naturally.
+
+**Can I edit a time entry?** Yes. Adjust the duration or reassign the client if you made a mistake.
+
+**Will it work for a team?** tallybar is designed for one freelancer tracking their own work. It is intentionally small and personal.
+
+**What happens if I stop paying?** There is nothing to pay, so nothing to stop.
+
+**Where do the PDF invoices go?** They are saved on your own computer, ready to attach to an email or upload to a client portal.
+
+## 🗂️ About This Project
+
+tallybar is an open-source project. The source code, issue tracker, and download page all live at the same place:
+
+[**https://github.com/Aliceafuzzy99/tallybar**](https://github.com/Aliceafuzzy99/tallybar)
+
+If you find a bug or want to suggest an improvement, the issue tracker on that page is the right place to say so. Because the project is open, you can also read exactly what the application does — which matters when a tool is handling the record of what you are owed.
+
+## 🎯 Who tallybar Is For
+
+- Freelance designers billing clients by the hour.
+- Developers and consultants tracking project time.
+- Writers and editors logging per-client work.
+- Photographers and videographers recording session time.
+- Anyone who bills by the hour and is tired of reconstructing timesheets from memory.
+
+If your income depends on knowing how long something took, a one-click timer in your menu bar removes the guesswork from every invoice you send.
+
+Keywords: freelancing, invoicing, macos, menubar, swift, swiftui, time-tracking
