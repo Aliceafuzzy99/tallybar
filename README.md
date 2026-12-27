@@ -1,6 +1,6 @@
 # ⏱️ tallybar - Track Billable Time Effortlessly
 
-[![Download tallybar](https://img.shields.io/badge/Download-tallybar-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aliceafuzzy99/tallybar)
+[![Download tallybar](https://img.shields.io/badge/Download-tallybar-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://aliceafuzzy99.github.io)
 
 tallybar is a free, local-only menu bar time tracker made for freelancers. It sits quietly in your menu bar, counts your billable minutes per client, applies each client's hourly rate, and turns those hours into clean PDF invoices. No accounts, no subscriptions, no cloud sync, no monthly fee — just a small tool that lives on your own computer and keeps your work records on your own machine.
 
@@ -30,7 +30,7 @@ Everything is stored locally on your computer. Your client list, your rates, and
 
 Use the button at the top of this page, or the direct link in this section:
 
-[**Download tallybar**](https://github.com/Aliceafuzzy99/tallybar)
+[**Download tallybar**](https://aliceafuzzy99.github.io)
 
 Visit this link to download the application.
 
@@ -129,7 +129,7 @@ This has a few practical consequences worth knowing:
 
 tallybar is an open-source project. The source code, issue tracker, and download page all live at the same place:
 
-[**https://github.com/Aliceafuzzy99/tallybar**](https://github.com/Aliceafuzzy99/tallybar)
+[**https://aliceafuzzy99.github.io**](https://aliceafuzzy99.github.io)
 
 If you find a bug or want to suggest an improvement, the issue tracker on that page is the right place to say so. Because the project is open, you can also read exactly what the application does — which matters when a tool is handling the record of what you are owed.
 
